@@ -4,7 +4,7 @@ This video demonstrates the account-creation form and client-side validation imp
 
 ## Video Demonstration
 
-[[Watch the Awrecking Goals Create Account Demo](https://drive.google.com/file/d/1rW_WRPOy-mk3AsaK7AtWMlL0p-Be4Scq/view?usp=drive_link)
+[[Watch the Awrecking Goals Create Account Demo](https://drive.google.com/file/d/1ld4gPQ7jFyfljmyeBk6Q51ShtYUYXhy0/view?usp=drive_link)
 
 ## Website
 
