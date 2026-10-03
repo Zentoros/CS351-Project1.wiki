@@ -4,11 +4,11 @@ This video demonstrates the account-creation form and client-side validation imp
 
 ## Video Demonstration
 
-[[Watch the Awrecking Goals Create Account Demo](https://drive.google.com/file/d/1ld4gPQ7jFyfljmyeBk6Q51ShtYUYXhy0/view?usp=drive_link)
+[Watch the Awrecking Goals Create Account Demo](https://drive.google.com/file/d/1ld4gPQ7jFyfljmyeBk6Q51ShtYUYXhy0/view?usp=drive_link)
 
 ## Website
 
-[[Open the Awrecking Goals Website](https://storage.googleapis.com/dist_bucket_bruh/index.html#/create-account)](https://storage.googleapis.com/dist_bucket_bruh/index.html#/create-account)
+[Open the Awrecking Goals Website](https://storage.googleapis.com/dist_bucket_bruh/index.html#/create-account)](https://storage.googleapis.com/dist_bucket_bruh/index.html#/create-account)
 
 ## Features Demonstrated
 
