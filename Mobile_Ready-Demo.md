@@ -4,8 +4,8 @@ This demonstration shows the responsive mobile version of the Awrecking Goals on
 
 ## Video Demonstration
 
-- [[Watch Mobile Demo – Part 1](https://drive.google.com/file/d/1GWIDzq3K_UUn6bfUgiZlVJaQ15D4xvUW/view?usp=drive_link)
-- [[Watch Mobile Demo – Part 2](https://drive.google.com/file/d/1UWgUZW0CJs6BscPPddV-7GwI3CEcoOcE/view?usp=drive_link)
+- [Watch Mobile Demo – Part 1](https://drive.google.com/file/d/1GWIDzq3K_UUn6bfUgiZlVJaQ15D4xvUW/view?usp=drive_link)
+- [Watch Mobile Demo – Part 2](https://drive.google.com/file/d/1UWgUZW0CJs6BscPPddV-7GwI3CEcoOcE/view?usp=drive_link)
 
 Together, the two videos demonstrate the website’s responsive navigation, product catalog, product filtering, product-detail pages, shopping cart, and Create Account form.
 
